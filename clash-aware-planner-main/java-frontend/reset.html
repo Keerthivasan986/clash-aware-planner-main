@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reset Timetable</title>
+</head>
+<body>
+    <h1>Resetting Timetable...</h1>
+    <p>Clearing all data and redirecting...</p>
+    
+    <script>
+        // Clear all local storage
+        localStorage.removeItem('timetableClasses');
+        console.log('Local storage cleared');
+        
+        // Redirect to main application
+        setTimeout(() => {
+            window.location.href = 'index.html';
+        }, 1000);
+    </script>
+</body>
+</html>
